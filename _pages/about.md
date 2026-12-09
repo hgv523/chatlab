@@ -88,6 +88,7 @@ News
 
 <div class="chatlab-news-panel">
   <ul id="news-list">
+    <li>[2026.11] Rayna Gollapalli joined CHAT Lab for a four-week fellowship as a OneIT AI Student Fellow and presented the lab's research. Congratulations, Rayna!</li>
     <li>[2026.10] CHAT Lab received an award from the OpenAI Researcher Access Program to support the project "Shared Situational Awareness for Human-AI Interaction in Construction Safety Application".</li>
     <li>[2026.10] Congratulations to Swapn Shah on winning the 2nd Place Poster Prize in the INFORMS K-12 Education Outreach and Networking Program for the poster "All Four AIs Said 'Danger.' None of Them Agreed Why".</li>
     <li>[2026.10] Congratulations to Shuai Shao on winning the 3rd Place Poster Prize in the INFORMS K-12 Education Outreach and Networking Program for the poster "What Can AI Spot on a Construction Site?"</li>

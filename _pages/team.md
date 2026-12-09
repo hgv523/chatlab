@@ -152,31 +152,6 @@ redirect_from:
 
 <div style="display: flex; align-items: flex-start; gap: 24px; margin-top: 1.2em; padding: 20px; background: #f9f9f9; border-radius: 12px; border: 1px solid #e8e8e8;">
   <div style="flex: 0 0 140px;">
-    <img src="{{ site.url }}/images/Ananya%20Patchigolla%20Professsional%20Picture.jpg"
-         alt="Ananya Patchigolla headshot"
-         style="width:140px; height: 175px; object-fit: cover; border-radius: 10px; display: block; box-shadow: 0 2px 8px rgba(0,0,0,0.12);">
-  </div>
-  <div style="flex: 1;">
-    <h3 style="margin: 0 0 0.15em 0; font-size: 1.1em;">Ananya Patchigolla</h3>
-    <p style="margin: 0 0 0.75em 0; font-size: 0.88em; color: #666; font-style: italic; letter-spacing: 0.01em;">
-      B.S. Computer Science, Expected May 2027
-    </p>
-    <p style="margin: 0 0 0.9em 0; line-height: 1.75; text-align: justify; font-size: 0.95em; color: #333;">
-      Hello! My name is Ananya Patchigolla, and I am a Computer Science student concentrating in AI, Robotics, and Gaming. I have a strong interest in software development, artificial intelligence, and emerging technologies, especially Edge AI and real-time systems. Outside of academics, I enjoy singing, dancing, and exploring creative outlets through technology and design.
-    </p>
-    <p style="margin: 0;">
-      <a href="https://www.linkedin.com/in/ananya-patchigolla" target="_blank" style="margin-right: 14px; text-decoration: none; color: #0077B5; font-size: 0.9em;">
-        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" style="width:15px; vertical-align: middle; margin-right: 4px; filter: invert(31%) sepia(98%) saturate(400%) hue-rotate(170deg);">LinkedIn
-      </a>
-      <a href="mailto:sridurga.pat@gmail.com" style="text-decoration: none; color: #D44638; font-size: 0.9em;">
-        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/gmail.svg" style="width:15px; vertical-align: middle; margin-right: 4px; filter: invert(31%) sepia(98%) saturate(400%) hue-rotate(330deg);">Email
-      </a>
-    </p>
-  </div>
-</div>
-
-<div style="display: flex; align-items: flex-start; gap: 24px; margin-top: 1.2em; padding: 20px; background: #f9f9f9; border-radius: 12px; border: 1px solid #e8e8e8;">
-  <div style="flex: 0 0 140px;">
     <img src="{{ site.url }}/images/Shreem_Dixit.jpg"
          alt="Shreem Dixit headshot"
          style="width:140px; height: 175px; object-fit: cover; border-radius: 10px; display: block; box-shadow: 0 2px 8px rgba(0,0,0,0.12);">
@@ -219,6 +194,50 @@ redirect_from:
         <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" style="width:15px; vertical-align: middle; margin-right: 4px; filter: invert(31%) sepia(98%) saturate(400%) hue-rotate(170deg);">LinkedIn
       </a>
       <a href="mailto:amangold@charlotte.edu" style="text-decoration: none; color: #D44638; font-size: 0.9em;">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/gmail.svg" style="width:15px; vertical-align: middle; margin-right: 4px; filter: invert(31%) sepia(98%) saturate(400%) hue-rotate(330deg);">Email
+      </a>
+    </p>
+  </div>
+</div>
+
+<h2>Alumni</h2>
+
+<div style="display: flex; align-items: flex-start; gap: 24px; margin-top: 1.2em; padding: 20px; background: #f9f9f9; border-radius: 12px; border: 1px solid #e8e8e8;">
+  <div style="flex: 0 0 140px;">
+    <img src="{{ site.url }}/images/Rayna_Gollapalli.png"
+         alt="Rayna Gollapalli headshot"
+         style="width:140px; height: 175px; object-fit: cover; border-radius: 10px; display: block; box-shadow: 0 2px 8px rgba(0,0,0,0.12);">
+  </div>
+  <div style="flex: 1;">
+    <h3 style="margin: 0 0 0.15em 0; font-size: 1.1em;">Rayna Gollapalli</h3>
+    <p style="margin: 0 0 0.75em 0; font-size: 0.88em; color: #666; font-style: italic; letter-spacing: 0.01em;">
+      OneIT AI Student Fellow, November 2026
+    </p>
+    <p style="margin: 0 0 0.9em 0; line-height: 1.75; text-align: justify; font-size: 0.95em; color: #333;">
+      Rayna is pursuing a B.S. in Data Science at UNC Charlotte, expected in 2028, and also studies finance, risk management, and insurance. During her four-week OneIT AI fellowship, she presented CHAT Lab's research.
+    </p>
+  </div>
+</div>
+
+<div style="display: flex; align-items: flex-start; gap: 24px; margin-top: 1.2em; padding: 20px; background: #f9f9f9; border-radius: 12px; border: 1px solid #e8e8e8;">
+  <div style="flex: 0 0 140px;">
+    <img src="{{ site.url }}/images/Ananya%20Patchigolla%20Professsional%20Picture.jpg"
+         alt="Ananya Patchigolla headshot"
+         style="width:140px; height: 175px; object-fit: cover; border-radius: 10px; display: block; box-shadow: 0 2px 8px rgba(0,0,0,0.12);">
+  </div>
+  <div style="flex: 1;">
+    <h3 style="margin: 0 0 0.15em 0; font-size: 1.1em;">Ananya Patchigolla</h3>
+    <p style="margin: 0 0 0.75em 0; font-size: 0.88em; color: #666; font-style: italic; letter-spacing: 0.01em;">
+      B.S. Computer Science, Expected May 2027
+    </p>
+    <p style="margin: 0 0 0.9em 0; line-height: 1.75; text-align: justify; font-size: 0.95em; color: #333;">
+      Hello! My name is Ananya Patchigolla, and I am a Computer Science student concentrating in AI, Robotics, and Gaming. I have a strong interest in software development, artificial intelligence, and emerging technologies, especially Edge AI and real-time systems. Outside of academics, I enjoy singing, dancing, and exploring creative outlets through technology and design.
+    </p>
+    <p style="margin: 0;">
+      <a href="https://www.linkedin.com/in/ananya-patchigolla" target="_blank" style="margin-right: 14px; text-decoration: none; color: #0077B5; font-size: 0.9em;">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" style="width:15px; vertical-align: middle; margin-right: 4px; filter: invert(31%) sepia(98%) saturate(400%) hue-rotate(170deg);">LinkedIn
+      </a>
+      <a href="mailto:sridurga.pat@gmail.com" style="text-decoration: none; color: #D44638; font-size: 0.9em;">
         <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/gmail.svg" style="width:15px; vertical-align: middle; margin-right: 4px; filter: invert(31%) sepia(98%) saturate(400%) hue-rotate(330deg);">Email
       </a>
     </p>
